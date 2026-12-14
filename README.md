@@ -159,3 +159,7 @@ the RFC 3161 token, the receipt signature and, for document submissions, each fi
 * Block hash covers the sealer signature; receipts are signed with the block key; device identities must be FQDNs.
 
 See `FORMATS.md` for byte-level formats.
+
+## Manifesto
+
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. POLARYS puts the manifesto's idea of transparency into practice: records that matter should be verifiable, not simply trusted. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
