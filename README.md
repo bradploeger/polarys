@@ -162,4 +162,4 @@ See `FORMATS.md` for byte-level formats.
 
 ## Manifesto
 
-I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. POLARYS puts the manifesto's idea of transparency into practice: records that matter should be verifiable, not simply trusted. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. POLARYS puts the manifesto's idea of transparency into practice: records that matter should be verifiable, not simply trusted. Read the full text at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
